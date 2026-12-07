@@ -1,4 +1,4 @@
-export class Cliente {
+class Cliente {
     #telefone;
     constructor(matricula, nome, endereco, telefone) {
         this.matricula = matricula;
@@ -25,3 +25,5 @@ export class Cliente {
 - endereco: ${this.endereco}.`);
     }
 }
+
+export { Cliente };
