@@ -1,4 +1,4 @@
-export class Servico {
+class Servico {
     #status = "não iniciado";
     #altStatus = ["em andamento", "concluído", "cancelado"];
     #descProblema;
@@ -72,3 +72,5 @@ export class Servico {
         return true;
     }
 }
+
+export { Servico };
